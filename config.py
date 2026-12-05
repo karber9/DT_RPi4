@@ -1,0 +1,47 @@
+
+BROKER_HOST = "127.0.0.1" #SET MQTT BROKER IP ADDRESS
+BROKER_PORT = 1883
+
+#topic
+MQTT_TOPIC = "robot/state/v1"
+
+MQTT_QOS = 0
+MQTT_RETAIN = False
+MQTT_KEEPALIVE_S = 60
+
+NUM_JOINTS = 3
+
+#20Hz
+T_PUB_S = 0.05
+
+# q(t) = offset + amplitude * sin(omega * t + phase)
+# Angles: rad
+# Omega: rad/sek
+AMPLITUDES_RAD = (0.5, 0.3, 0.4)
+OMEGA_RAD_S = (1.0, 0.8, 1.2)
+PHASES_RAD = (0.0, 0.0, 1.5707963267948966)
+OFFSETS_RAD = (0.0, 0.0, 0.0)
+
+NOISE_ENABLED = False
+
+NOISE_MEAN_RAD = 0.0
+NOISE_STD_RAD = 0.03
+RANDOM_SEED = 42
+
+LOG_QUEUE_CAPACITY = 2000
+LOG_BATCH_SIZE = 20
+LOG_FLUSH_INTERVAL_S = 1.0
+
+WARMUP_S = 2.0
+
+# measurement time
+MEASUREMENT_S = 10.0
+RESULTS_DIR = "results"
+
+
+# mqtt connection
+MQTT_CONNECT_TIMEOUT_S = 10.0
+MQTT_RECONNECT_MIN_S = 1
+MQTT_RECONNECT_MAX_S = 5
+
+TIMEOUT_RX_S = 0.20

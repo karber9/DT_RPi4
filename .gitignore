@@ -1,0 +1,33 @@
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Experimental data and generated results
+results/
+*.csv
+*.log
+
+# MATLAB and Simulink generated files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.m~
+*.mat
+
+# Local configuration
+.env
+.env.local
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
